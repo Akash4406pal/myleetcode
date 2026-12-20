@@ -2,15 +2,15 @@ class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
         int n=nums.size();
-        long long sum=0;
-        for(int l=0;l<n;l++){
-            int maxi=nums[l],mini=nums[l];
-            for(int r=l;r<n;r++){
-                maxi=max(maxi,nums[r]);
-                mini=min(mini,nums[r]);
-                sum+=(maxi-mini);
+        long long ans=0;
+           for(int i=0;i<n;i++){
+            int maxi=nums[i],mini=nums[i];
+            for(int j=i;j<n;j++){
+                maxi=max(maxi,nums[j]);
+                mini=min(mini,nums[j]);
+                ans+=(maxi-mini);
             }
-        }
-        return sum;
+           }
+           return ans;
     }
 };
