@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/Akash4406pal/myleetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1137-n-th-tribonacci-number](https://github.com/Akash4406pal/myleetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Akash4406pal/myleetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/Akash4406pal/myleetcode/tree/master/2240-number-of-ways-to-buy-pens-and-pencils) |
 | [3870-count-commas-in-range](https://github.com/Akash4406pal/myleetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Akash4406pal/myleetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3894-traffic-signal-color](https://github.com/Akash4406pal/myleetcode/tree/master/3894-traffic-signal-color) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1534-count-good-triplets](https://github.com/Akash4406pal/myleetcode/tree/master/1534-count-good-triplets) |
 | [1995-count-special-quadruplets](https://github.com/Akash4406pal/myleetcode/tree/master/1995-count-special-quadruplets) |
+| [2240-number-of-ways-to-buy-pens-and-pencils](https://github.com/Akash4406pal/myleetcode/tree/master/2240-number-of-ways-to-buy-pens-and-pencils) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/Akash4406pal/myleetcode/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Akash4406pal/myleetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Akash4406pal/myleetcode/tree/master/3483-unique-3-digit-even-numbers) |
